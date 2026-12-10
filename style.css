@@ -17,3 +17,15 @@ hr { border: 0; border-top: 1px solid var(--card); margin: 3rem 0; }
 dt { font-weight: 600; margin-top: 1rem; }
 dd { margin: .2rem 0 0; }
 footer { margin-top: 3rem; }
+.store { margin: 1.5rem 0; }
+.store img { display: block; height: 40px; width: auto; }
+.lead { font-size: 1.1rem; }
+.soon { background: var(--card); border-radius: 14px; padding: .2rem 1.1rem .6rem; margin: 1.8rem 0; border-left: 4px solid var(--accent); }
+.soon h2 { margin-top: .9rem; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--card); display: block; }
+.shots figcaption { color: var(--muted); font-size: .85rem; margin-top: .35rem; text-align: center; }
+ul { padding-left: 1.2rem; }
+li { margin: .25rem 0; }
+footer a { color: var(--muted); }
