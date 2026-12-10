@@ -1,16 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://abko.github.io/chargers-site/</loc>
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://abko.github.io/chargers-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abko.github.io/chargers-site/en/"/>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/laadpalen-zoeken-kaart-prijzen.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/kaart-vrije-en-bezette-laadpalen.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/mijn-laders-per-plek.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/laadpaal-prijs-per-kwh.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/aankomstmelding-laadpaal-vrij.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/og-nl.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://abko.github.io/chargers-site/en/</loc>
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://abko.github.io/chargers-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abko.github.io/chargers-site/en/"/>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/en/search-ev-chargers-map-prices.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/en/map-free-and-busy-chargers.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/en/my-chargers-per-place.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/en/ev-charger-price-per-kwh.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/en/arrival-alert-charger-free.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/og-en.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://abko.github.io/chargers-site/support/</loc>

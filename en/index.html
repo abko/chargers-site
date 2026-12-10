@@ -4,100 +4,176 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="apple-itunes-app" content="app-id=6839909074">
-<title>Available chargers – free EV chargers in the Netherlands, live on your iPhone</title>
-<meta name="description" content="iPhone app that shows live which public EV charger in the Netherlands is available, with the price per kWh. Get an alert when a charger frees up near your home or work.">
+<title>Is the charger free? Available chargers – live EV charger availability in the Netherlands</title>
+<meta name="description" content="See live which public EV charger or charging point in the Netherlands is available, with the price per kWh. iPhone app to find a free charger or fast charger and get an alert when one frees up near home or work.">
 <link rel="canonical" href="https://abko.github.io/chargers-site/en/">
 <link rel="alternate" hreflang="nl" href="https://abko.github.io/chargers-site/">
 <link rel="alternate" hreflang="en" href="https://abko.github.io/chargers-site/en/">
 <link rel="alternate" hreflang="x-default" href="https://abko.github.io/chargers-site/">
+<meta name="theme-color" content="#0f8f7e">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="nl_NL">
 <meta property="og:site_name" content="Available chargers">
-<meta property="og:title" content="Available chargers – free EV chargers in the Netherlands">
-<meta property="og:description" content="See live which charger is available and what it costs, and get an alert when one frees up near your home or work.">
+<meta property="og:title" content="Is the charger free? See it live with Available chargers">
+<meta property="og:description" content="See live which EV charger in the Netherlands is available and what charging costs per kWh, and get an alert when one frees up near your home or work.">
 <meta property="og:url" content="https://abko.github.io/chargers-site/en/">
-<meta property="og:image" content="https://abko.github.io/chargers-site/icon.png">
-<meta property="og:image:alt" content="App icon of Available chargers">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://abko.github.io/chargers-site/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Available chargers: see live which EV charger is free, with the price per kWh">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abko.github.io/chargers-site/img/og-en.jpg">
 <link rel="stylesheet" href="../style.css">
-<link rel="icon" href="../icon.png">
-<link rel="apple-touch-icon" href="../icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Available chargers",
-  "alternateName": "Chargers",
-  "description": "Live availability and price of public EV chargers in the Netherlands, with an alert when a charger frees up at your places such as home or work.",
-  "operatingSystem": "iOS 27",
-  "applicationCategory": "TravelApplication",
-  "inLanguage": ["en", "nl"],
-  "countriesSupported": "NL",
-  "url": "https://abko.github.io/chargers-site/en/",
-  "image": "https://abko.github.io/chargers-site/icon.png",
-  "screenshot": "https://abko.github.io/chargers-site/img/en/1-search.jpg",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-  "author": { "@type": "Person", "name": "Abko Wijma" }
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://abko.github.io/chargers-site/#app",
+      "name": "Available chargers",
+      "alternateName": "Chargers",
+      "description": "iPhone app that shows live which public EV charger or charging point in the Netherlands is available, with the price per kWh, and alerts you when a charger frees up at your places such as home or work.",
+      "operatingSystem": "iOS 27",
+      "applicationCategory": "TravelApplication",
+      "applicationSubCategory": "Electric vehicles",
+      "inLanguage": ["en", "nl"],
+      "countriesSupported": "NL",
+      "url": "https://abko.github.io/chargers-site/en/",
+      "image": "https://abko.github.io/chargers-site/icon-512.png",
+      "keywords": "EV charger, charging point, charging station, free charger, charger availability, fast charger, electric car charging, charging cost, price per kWh, charge card, Netherlands",
+      "featureList": [
+        "Live availability of public EV chargers in the Netherlands",
+        "Price per kWh and start fee per connector, including VAT",
+        "Map with free (green) and busy (red) charging points within 1, 2 or 5 km",
+        "Filter by provider, power, connector and availability",
+        "Save chargers per place, such as home and work",
+        "Arrival alert: hear which saved charger is free when you arrive",
+        "Alert when a busy charger frees up",
+        "Live Activity on the Lock Screen",
+        "Directions in Apple Maps, Google Maps or Waze"
+      ],
+      "screenshot": [
+        { "@type": "ImageObject", "url": "https://abko.github.io/chargers-site/img/en/search-ev-chargers-map-prices.jpg", "caption": "Search for EV chargers with map and prices" },
+        { "@type": "ImageObject", "url": "https://abko.github.io/chargers-site/img/en/map-free-and-busy-chargers.jpg", "caption": "Map with free and busy chargers" },
+        { "@type": "ImageObject", "url": "https://abko.github.io/chargers-site/img/en/my-chargers-per-place.jpg", "caption": "My chargers, grouped per place" },
+        { "@type": "ImageObject", "url": "https://abko.github.io/chargers-site/img/en/ev-charger-price-per-kwh.jpg", "caption": "A charger with its price per kWh" },
+        { "@type": "ImageObject", "url": "https://abko.github.io/chargers-site/img/en/arrival-alert-charger-free.jpg", "caption": "Setting up arrival alerts" }
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+      "author": { "@type": "Person", "name": "Abko Wijma" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do I see whether a charger is free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Search in Available chargers by address or place, or tap your location. On the map free chargers are green and busy ones red; for each charger you see how many connectors are free and what charging costs per kWh." } },
+        { "@type": "Question", "name": "Is the app free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Search, My chargers, prices, sharing and navigation are free. The alerts are Pro: free to try for 14 days, then a one-time purchase. No subscription, and nothing is charged automatically." } },
+        { "@type": "Question", "name": "What does charging at a public charger cost?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It differs per operator and per charging point. The app shows the published price per kWh and start fee, including VAT. If your charge card or app charges a different rate, you enter your own price." } },
+        { "@type": "Question", "name": "Where does the data come from?",
+          "acceptedAnswer": { "@type": "Answer", "text": "From NDW, the Dutch national road traffic data portal: its open data on the availability and published rates of public chargers in the Netherlands." } },
+        { "@type": "Question", "name": "Are fast chargers included?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can filter by power, from 11 kW up to fast chargers of 150 kW and more, and by connector such as Type 2 and CCS." } },
+        { "@type": "Question", "name": "Does the app work in Belgium or Germany?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No, the app only shows chargers in the Netherlands." } },
+        { "@type": "Question", "name": "Which iPhone do I need?",
+          "acceptedAnswer": { "@type": "Answer", "text": "An iPhone with iOS 27 or later. The app is in English and Dutch." } }
+      ]
+    }
+  ]
 }
 </script>
 </head>
-<body>
+<body class="home">
 <main>
 <header>
-  <img src="../icon.png" alt="" width="56" height="56">
-  <div><h1>Available chargers</h1><p>Free EV chargers in the Netherlands · iPhone app</p></div>
+  <img src="../icon-512.png" alt="App icon of Available chargers" width="56" height="56">
+  <div><p class="name">Available chargers</p><p>iPhone app · the Netherlands</p></div>
 </header>
 <nav class="lang" aria-label="Language"><a href="../" hreflang="nl" lang="nl">Nederlands</a> · <strong>English</strong></nav>
 
-<p class="lead">Know whether a charger is free before you get there. Available chargers shows the live availability and price of public EV chargers in the Netherlands, and tells you as soon as one frees up at your places, such as home or work.</p>
+<h1>See live which EV charger is free</h1>
+<p class="lead">Know whether a charger is free before you get there. Available chargers shows the live availability and price per kWh of public EV chargers and charging points across the Netherlands, and tells you as soon as one frees up at your places, such as home or work. Made for everyone who drives electric and charges on the street or on the road.</p>
 
 <section class="soon" aria-labelledby="soon">
   <h2 id="soon">Coming soon to the App Store</h2>
-  <p>Apple is reviewing the app right now. As soon as it is available, the download link will be here.</p>
+  <p>Apple is reviewing the app right now. As soon as it is available, the free download link will be here.</p>
 </section>
 
-<section aria-labelledby="features">
-<h2 id="features">What the app does</h2>
-
-<h3>Find chargers</h3>
-<ul>
-  <li>Search by address, place or company, use your current location or pick a spot on the map.</li>
-  <li>See on the map which chargers within 1, 2 or 5 km are free (green) or busy (red).</li>
-  <li>Filter by provider, power (up to fast chargers of 150 kW and more), connector and availability.</li>
-  <li>Price per kWh and start fee per connector, including VAT.</li>
-</ul>
-
-<h3>My chargers</h3>
-<ul>
-  <li>Save the chargers you use; they are grouped per place (Home, Work, …).</li>
-  <li>Free ones first, then the nearest, or the cheapest if you choose that per place.</li>
-  <li>Enter your own price when your charge card or app charges a different rate.</li>
-</ul>
-
-<h3>Alerts (Pro)</h3>
-<ul>
-  <li><strong>Arrival alert:</strong> arrive at one of your places and hear which saved charger is free, or that they are all busy.</li>
-  <li><strong>All busy?</strong> Tap the alert and the app checks every minute until one frees up.</li>
-  <li><strong>Notify when free</strong> for a single charger, until a time you choose.</li>
-  <li>A <strong>Live Activity</strong> on your Lock Screen shows what the app is watching.</li>
-</ul>
-
-<h3>Share and navigate</h3>
-<ul>
-  <li>Start directions in Apple Maps, Google Maps or Waze.</li>
-  <li>Share the location with your car (the Tesla app, for example) or with someone else.</li>
-</ul>
+<section class="feature" aria-labelledby="find">
+  <div>
+    <h2 id="find">Find a free charger</h2>
+    <p>Search by address, place or company, use your current location or pick a spot on the map. You see right away which charging stations nearby have a free connector.</p>
+    <ul>
+      <li>Chargers within 1, 2 or 5 km, with how many connectors are free at each charging point.</li>
+      <li>Filter by provider, power (from 11 kW up to fast chargers of 150 kW and more), connector such as Type 2 or CCS, and availability.</li>
+      <li>Price per kWh and start fee per connector, including VAT.</li>
+    </ul>
+  </div>
+  <figure><img src="../img/en/search-ev-chargers-map-prices.jpg" alt="Searching for EV chargers around an address in Utrecht: map with free and busy charging points and the price per kWh" width="440" height="956" loading="lazy"><figcaption>Search with map and prices</figcaption></figure>
 </section>
 
-<section aria-labelledby="screens">
-<h2 id="screens">What it looks like</h2>
-<div class="shots">
-  <figure><img src="../img/en/1-search.jpg" alt="Searching around an address: a map with free and busy chargers and the price per connector" width="440" height="956" loading="lazy"><figcaption>Search with map and prices</figcaption></figure>
-  <figure><img src="../img/en/3-my-chargers.jpg" alt="My chargers grouped under Home, free chargers on top" width="440" height="956" loading="lazy"><figcaption>My chargers per place</figcaption></figure>
-  <figure><img src="../img/en/4-detail.jpg" alt="A charger's details: connectors, price, notify when free and your own price" width="440" height="956" loading="lazy"><figcaption>A charger in detail</figcaption></figure>
-  <figure><img src="../img/en/5-arrival-alerts.jpg" alt="Setting up arrival alerts for a place, with days and times" width="440" height="956" loading="lazy"><figcaption>Arrival alerts</figcaption></figure>
-</div>
+<section class="feature flip" aria-labelledby="map">
+  <div>
+    <h2 id="map">The map: green is free, red is busy</h2>
+    <p>Open the map full screen and see at a glance where you can charge. Tap a charger on the map to jump to it in the list, with its connectors, power and what charging costs.</p>
+  </div>
+  <figure><img src="../img/en/map-free-and-busy-chargers.jpg" alt="Full-screen map with free (green) and busy (red) EV chargers" width="440" height="956" loading="lazy"><figcaption>Free and busy chargers on the map</figcaption></figure>
+</section>
+
+<section class="feature" aria-labelledby="mine">
+  <div>
+    <h2 id="mine">My chargers: the ones you use</h2>
+    <p>Save the chargers you use often. They are grouped per place (Home, Work, …), with the free ones on top.</p>
+    <ul>
+      <li>Free ones first, then the nearest, or the cheapest if you choose that per place.</li>
+      <li>Enter your own price when your charge card or charging app charges a different rate.</li>
+      <li>Pull down to refresh; the app fetches the status live.</li>
+    </ul>
+  </div>
+  <figure><img src="../img/en/my-chargers-per-place.jpg" alt="My chargers: saved chargers near Home with free connectors, power and price per kWh" width="440" height="956" loading="lazy"><figcaption>My chargers per place</figcaption></figure>
+</section>
+
+<section class="feature flip" aria-labelledby="cost">
+  <div>
+    <h2 id="cost">What does charging cost?</h2>
+    <p>Charging at a public charger costs something different with every operator. The app shows the published charging cost per connector: the price per kWh, any start fee and parking or time rates, including VAT. So you can compare charging rates before you plug in.</p>
+    <p>When an operator publishes no price, it says “No price published”. If your charge card or app charges a different rate, enter it yourself; it then shows next to the published price.</p>
+  </div>
+  <figure><img src="../img/en/ev-charger-price-per-kwh.jpg" alt="A charger's details: connectors, power, price per kWh incl. VAT and your own price" width="440" height="956" loading="lazy"><figcaption>A charger with its price per kWh</figcaption></figure>
+</section>
+
+<section class="feature" aria-labelledby="alerts">
+  <div>
+    <h2 id="alerts">An alert when a charger frees up (Pro)</h2>
+    <ul>
+      <li><strong>Arrival alert:</strong> arrive at one of your places and hear which saved charger is free, or that they are all busy.</li>
+      <li><strong>All busy?</strong> Tap the alert and the app checks every minute until a charging point frees up.</li>
+      <li><strong>Notify when free</strong> for a single charger, until a time you choose.</li>
+      <li>A <strong>Live Activity</strong> on your Lock Screen shows what the app is watching.</li>
+    </ul>
+  </div>
+  <figure><img src="../img/en/arrival-alert-charger-free.jpg" alt="Setting up arrival alerts for Home, with days and times" width="440" height="956" loading="lazy"><figcaption>Arrival alerts per place</figcaption></figure>
+</section>
+
+<section aria-labelledby="how">
+<h2 id="how">How to see whether a charger is free</h2>
+<ol>
+  <li>Open Available chargers and tap <em>Search</em>.</li>
+  <li>Type an address, place or company, or tap the location button for chargers near you.</li>
+  <li>Pick the radius: 1, 2 or 5 km. Green is free, red is busy; each charger shows for example “3/4”: three of its four connectors free.</li>
+  <li>Tap + to save a charger in My chargers, or touch and hold it to get directions in Apple Maps, Google Maps or Waze.</li>
+</ol>
+</section>
+
+<section aria-labelledby="share">
+<h2 id="share">Share and navigate</h2>
+<p>Start directions to a charging station in Apple Maps, Google Maps or Waze, or share the location with your car (the Tesla app, for example), in Messages or with someone else.</p>
 </section>
 
 <section aria-labelledby="pro">
@@ -113,14 +189,16 @@
 <section aria-labelledby="faq">
 <h2 id="faq">Frequently asked questions</h2>
 <dl>
+  <dt>How do I see whether a charger is free?</dt>
+  <dd>Search by address or place, or tap your location. On the map free chargers are green and busy ones red; for each charger you see how many connectors are free and what charging costs per kWh.</dd>
   <dt>Is the app free?</dt>
   <dd>Yes. Search, My chargers, prices, sharing and navigation are free. The alerts are Pro: free to try for 14 days, then a one-time purchase.</dd>
+  <dt>What does charging at a public charger cost?</dt>
+  <dd>It differs per operator and per charging point. The app shows the published price per kWh and start fee, including VAT. If your charge card or app charges a different rate, you enter your own price.</dd>
   <dt>Where does the data come from?</dt>
   <dd>From NDW, the Dutch national road traffic data portal: its open data on the availability and published rates of public chargers in the Netherlands.</dd>
-  <dt>How up to date is the availability?</dt>
-  <dd>The app fetches the data live from NDW. It can lag reality by a few minutes.</dd>
-  <dt>Why do some chargers have no price?</dt>
-  <dd>Not every operator publishes its rates. You can then enter what you pay with your charge card or app.</dd>
+  <dt>Are fast chargers included?</dt>
+  <dd>Yes. You can filter by power, from 11 kW up to fast chargers of 150 kW and more, and by connector such as Type 2 and CCS.</dd>
   <dt>Does the app work in Belgium or Germany?</dt>
   <dd>No, the app only shows chargers in the Netherlands.</dd>
   <dt>Which iPhone do I need?</dt>
