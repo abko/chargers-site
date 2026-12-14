@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://abko.github.io/chargers-site/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://abko.github.io/chargers-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abko.github.io/chargers-site/en/"/>
     <image:image><image:loc>https://abko.github.io/chargers-site/img/laadpalen-zoeken-kaart-prijzen.jpg</image:loc></image:image>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://abko.github.io/chargers-site/en/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://abko.github.io/chargers-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abko.github.io/chargers-site/en/"/>
     <image:image><image:loc>https://abko.github.io/chargers-site/img/en/search-ev-chargers-map-prices.jpg</image:loc></image:image>
@@ -26,10 +26,10 @@
   </url>
   <url>
     <loc>https://abko.github.io/chargers-site/support/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://abko.github.io/chargers-site/privacy/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>
