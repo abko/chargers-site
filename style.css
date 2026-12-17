@@ -28,6 +28,8 @@ footer a { color: var(--muted); }
 header .name { font-size: 1.25rem; font-weight: 700; margin: 0; color: inherit; }
 .home main { max-width: 54rem; }
 .home h1 { font-size: 2rem; margin: .5rem 0 .6rem; }
+.hero { margin: 1.8rem 0 0; }
+.hero img { width: 100%; height: auto; display: block; border-radius: 22px; box-shadow: 0 12px 40px rgba(0,0,0,.25); }
 .feature { display: grid; grid-template-columns: 1fr 15rem; gap: 2rem; align-items: center; margin: 2.5rem 0; }
 .feature.flip { grid-template-columns: 15rem 1fr; }
 .feature.flip > figure { order: -1; }
