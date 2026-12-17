@@ -26,6 +26,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://abko.github.io/chargers-site/img/og-nl.jpg">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="frame.css">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script type="application/ld+json">
@@ -82,8 +83,6 @@
       "mainEntity": [
         { "@type": "Question", "name": "Hoe zie ik of een laadpaal vrij is?",
           "acceptedAnswer": { "@type": "Answer", "text": "Zoek in Available chargers op adres of plaats, of tik op je locatie. Op de kaart zijn vrije laadpalen groen en bezette rood; per laadpaal zie je hoeveel aansluitingen vrij zijn en wat laden kost per kWh." } },
-        { "@type": "Question", "name": "Is de app gratis?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Ja, de app is gratis te downloaden en te gebruiken." } },
         { "@type": "Question", "name": "Wat kost laden bij een openbare laadpaal?",
           "acceptedAnswer": { "@type": "Answer", "text": "Dat verschilt per exploitant en per laadpunt. De app toont de prijs per kWh en het starttarief die de exploitant publiceert, inclusief btw. Je laadpas of laadapp kan daar andere kosten bij rekenen, zoals een opslag, starttarief of abonnement; vul dan je eigen prijs in." } },
         { "@type": "Question", "name": "Is de getoonde prijs wat ik betaal?",
@@ -107,13 +106,19 @@
 </script>
 </head>
 <body class="home">
+<!-- shared header: scripts/site.swift --frame -->
+<header class="site-header"><div>
+  <a class="brand" href="./"><img src="apple-touch-icon.png" alt="Icoon van Available chargers" width="40" height="40"><span><strong>Available chargers</strong><small>iPhone-app · Nederland</small></span></a>
+  <nav aria-label="Pagina's">
+    <a href="./" aria-current="page">Home</a>
+    <a href="support/">Hulp</a>
+    <a href="privacy/">Privacy</a>
+    <a href="en/" hreflang="en" lang="en">English</a>
+    <a class="tip" href="https://ko-fi.com/appwinkel" rel="noopener" aria-label="Trakteer op koffie">☕ <span>Trakteer op </span>koffie</a>
+  </nav>
+</div></header>
+<!-- end of shared header -->
 <main>
-<header>
-  <img src="icon-512.png" alt="Icoon van de app Available chargers" width="56" height="56">
-  <div><p class="name">Available chargers</p><p>iPhone-app · Nederland</p></div>
-</header>
-<nav class="lang" aria-label="Taal"><strong>Nederlands</strong> · <a href="en/" hreflang="en" lang="en">English</a></nav>
-
 <h1>Zie live welke laadpaal vrij is</h1>
 <p class="lead">Altijd weten of er een laadpaal vrij is, voordat je er bent. Available chargers toont de actuele beschikbaarheid en de prijs per kWh van openbare laadpalen en laadpunten in heel Nederland, en waarschuwt je zodra er een vrijkomt bij jouw plekken, zoals thuis of op je werk. Handig voor iedereen die elektrisch rijdt en zijn auto onderweg of in de straat oplaadt.</p>
 
@@ -206,8 +211,6 @@
 <dl>
   <dt>Hoe zie ik of een laadpaal vrij is?</dt>
   <dd>Zoek op adres of plaats, of tik op je locatie. Op de kaart zijn vrije laadpalen groen en bezette rood; per laadpaal zie je hoeveel aansluitingen vrij zijn en wat laden kost per kWh.</dd>
-  <dt>Is de app gratis?</dt>
-  <dd>Ja, de app is gratis te downloaden en te gebruiken.</dd>
   <dt>Wat kost laden bij een openbare laadpaal?</dt>
   <dd>Dat verschilt per exploitant en per laadpunt. De app toont de prijs per kWh en het starttarief die de exploitant publiceert, inclusief btw. Je laadpas of laadapp kan daar andere kosten bij rekenen, zoals een opslag, starttarief of abonnement; vul dan je eigen prijs in.</dd>
   <dt>Is de getoonde prijs wat ik betaal?</dt>
@@ -227,8 +230,17 @@
 </dl>
 <p>Andere vraag? Kijk op de <a href="support/">hulppagina</a>.</p>
 </section>
-
-<footer>© 2026 Abko Wijma · <a href="support/">Hulp</a> · <a href="privacy/">Privacybeleid</a> · Gegevens: NDW (open data), zonder garantie</footer>
 </main>
+<!-- shared footer: scripts/site.swift --frame -->
+<footer class="site-footer"><div>
+  <h2>Andere apps</h2>
+  <ul>
+    <li><a href="https://abko.github.io/moonlightning-site/nl/" hreflang="nl"><img src="https://abko.github.io/moonlightning-site/apple-touch-icon.png" alt="Icoon van MoonLightning" width="44" height="44" loading="lazy"><span><strong>MoonLightning</strong>Een afstandsbediening voor je MoonLight-lampen.</span></a></li>
+    <li><a href="https://abko.github.io/wristrider-site/nl/" hreflang="nl"><img src="https://abko.github.io/wristrider-site/apple-touch-icon.png" alt="Icoon van Wrist Rider" width="44" height="44" loading="lazy"><span><strong>Wrist Rider</strong>Je GPX-route op je pols tijdens het mountainbiken.</span></a></li>
+  </ul>
+  <p>Gegevens: NDW (open data), zonder garantie.</p>
+  <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
+</div></footer>
+<!-- end of shared footer -->
 </body>
 </html>

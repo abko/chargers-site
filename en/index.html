@@ -25,6 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://abko.github.io/chargers-site/img/og-en.jpg">
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../frame.css">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <script type="application/ld+json">
@@ -73,8 +74,6 @@
       "mainEntity": [
         { "@type": "Question", "name": "How do I see whether a charger is free?",
           "acceptedAnswer": { "@type": "Answer", "text": "Search in Available chargers by address or place, or tap your location. On the map free chargers are green and busy ones red; for each charger you see how many connectors are free and what charging costs per kWh." } },
-        { "@type": "Question", "name": "Is the app free?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes, the app is free to download and use." } },
         { "@type": "Question", "name": "What does charging at a public charger cost?",
           "acceptedAnswer": { "@type": "Answer", "text": "It differs per operator and per charging point. The app shows the price per kWh and start fee the operator publishes, including VAT. Your charge card or app may add other costs, such as a markup, start fee or subscription; then enter your own price." } },
         { "@type": "Question", "name": "Is the price shown what I pay?",
@@ -94,13 +93,19 @@
 </script>
 </head>
 <body class="home">
+<!-- shared header: scripts/site.swift --frame -->
+<header class="site-header"><div>
+  <a class="brand" href="../en/"><img src="../apple-touch-icon.png" alt="App icon of Available chargers" width="40" height="40"><span><strong>Available chargers</strong><small>iPhone app · the Netherlands</small></span></a>
+  <nav aria-label="Pages">
+    <a href="../en/" aria-current="page">Home</a>
+    <a href="../support/#en">Help</a>
+    <a href="../privacy/#en">Privacy</a>
+    <a href="../" hreflang="nl" lang="nl">Nederlands</a>
+    <a class="tip" href="https://ko-fi.com/appwinkel" rel="noopener" aria-label="Buy me a coffee">☕ <span>Buy me a </span>coffee</a>
+  </nav>
+</div></header>
+<!-- end of shared header -->
 <main>
-<header>
-  <img src="../icon-512.png" alt="App icon of Available chargers" width="56" height="56">
-  <div><p class="name">Available chargers</p><p>iPhone app · the Netherlands</p></div>
-</header>
-<nav class="lang" aria-label="Language"><a href="../" hreflang="nl" lang="nl">Nederlands</a> · <strong>English</strong></nav>
-
 <h1>See live which EV charger is free</h1>
 <p class="lead">Know whether a charger is free before you get there. Available chargers shows the live availability and price per kWh of public EV chargers and charging points across the Netherlands, and tells you as soon as one frees up at your places, such as home or work. Made for everyone who drives electric and charges on the street or on the road.</p>
 
@@ -193,8 +198,6 @@
 <dl>
   <dt>How do I see whether a charger is free?</dt>
   <dd>Search by address or place, or tap your location. On the map free chargers are green and busy ones red; for each charger you see how many connectors are free and what charging costs per kWh.</dd>
-  <dt>Is the app free?</dt>
-  <dd>Yes, the app is free to download and use.</dd>
   <dt>What does charging at a public charger cost?</dt>
   <dd>It differs per operator and per charging point. The app shows the price per kWh and start fee the operator publishes, including VAT. Your charge card or app may add other costs, such as a markup, start fee or subscription; then enter your own price.</dd>
   <dt>Is the price shown what I pay?</dt>
@@ -210,8 +213,17 @@
 </dl>
 <p>Another question? See the <a href="../support/#en">help page</a>.</p>
 </section>
-
-<footer>© 2026 Abko Wijma · <a href="../support/#en">Help</a> · <a href="../privacy/#en">Privacy policy</a> · Data: NDW (open data), without warranty</footer>
 </main>
+<!-- shared footer: scripts/site.swift --frame -->
+<footer class="site-footer"><div>
+  <h2>Other apps</h2>
+  <ul>
+    <li><a href="https://abko.github.io/moonlightning-site/" hreflang="en"><img src="https://abko.github.io/moonlightning-site/apple-touch-icon.png" alt="App icon of MoonLightning" width="44" height="44" loading="lazy"><span><strong>MoonLightning</strong>A remote for your MoonLight lights.</span></a></li>
+    <li><a href="https://abko.github.io/wristrider-site/" hreflang="en"><img src="https://abko.github.io/wristrider-site/apple-touch-icon.png" alt="App icon of Wrist Rider" width="44" height="44" loading="lazy"><span><strong>Wrist Rider</strong>Your GPX route on your wrist while mountain biking.</span></a></li>
+  </ul>
+  <p>Data: NDW (open data), without warranty.</p>
+  <p>© 2026 Abko Wijma · <a href="mailto:appwinkel@icloud.com">appwinkel@icloud.com</a></p>
+</div></footer>
+<!-- end of shared footer -->
 </body>
 </html>
