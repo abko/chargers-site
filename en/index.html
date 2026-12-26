@@ -52,7 +52,7 @@
         "Map with free (green) and busy (red) charging points within 1, 2 or 5 km",
         "Filter by provider, power, connector and availability",
         "Save chargers per place, such as home and work",
-        "Arrival alert: hear which saved charger is free when you arrive",
+        "Arrival alert with the nearest or cheapest free charger near your place",
         "Alert when a busy charger frees up",
         "Live Activity on the Lock Screen",
         "Directions in Apple Maps, Google Maps or Waze"
@@ -106,9 +106,9 @@
 <!-- end of shared header -->
 <main>
 <h1>See live which EV charger is free</h1>
-<p class="lead">Know whether a charger is free before you get there. Available chargers shows the live availability and price per kWh of public EV chargers and charging points across the Netherlands, and tells you as soon as one frees up at your places, such as home or work. Made for everyone who drives electric and charges on the street or on the road.</p>
+<p class="lead">Know whether a charger is free before you get there. When you arrive at home or work, you get an alert with your best free charger: the nearest or the cheapest. If all are busy, the app waits for you and tells you as soon as one frees up. Available chargers shows the live availability and price per kWh of public EV chargers and charging points across the Netherlands. Made for everyone who drives electric and charges on the street or on the road.</p>
 
-<figure class="hero"><img src="../img/en/available-chargers-on-iphone.jpg" alt="Available chargers on three iPhones: searching for chargers with prices, the map of free and busy chargers, and the alert on arrival" width="1800" height="1000"></figure>
+<figure class="hero"><img src="../img/en/available-chargers-on-iphone.jpg" alt="Available chargers on three iPhones: searching for chargers with prices, the arrival alert with a free charger, and the Live Activity while the app waits" width="1800" height="1000"></figure>
 
 <section class="soon" aria-labelledby="download">
   <h2 id="download">Download on the App Store</h2>
@@ -122,17 +122,29 @@
     <p>You don't have to open the app: your iPhone notices that you are getting close to home or work. For that you give the app location access “Always”; your location stays on your iPhone.</p>
     <ol>
       <li><strong>Save your places</strong> and the chargers nearby, and turn on the arrival alert for the days and times you choose.</li>
-      <li><strong>Getting close?</strong> You get an alert with a free charger. Tap it to see that charger in the app.</li>
-      <li><strong>All busy?</strong> Tap the alert and the app checks every minute whether one frees up, for up to 2 hours. A <strong>Live Activity</strong> on your Lock Screen shows what the app is watching.</li>
+      <li><strong>Choose per place what you want to hear</strong>: the nearest free charger or the cheapest.</li>
+      <li><strong>Getting close?</strong> The app checks your saved chargers near that place and sends an alert with the best free one: which it is, why it was chosen and how many are free. Tap it to see that charger in the app.</li>
+    </ol>
+  </div>
+  <figure><img src="../img/en/arrival-alert-charger-free.jpg" alt="iPhone Lock Screen with the alert “Home: 2e Korte Baanstraat 1 is free”: 4 of 4 saved chargers near Home have a free connector" width="440" height="956" loading="lazy"><figcaption>The alert when you arrive</figcaption></figure>
+</section>
+
+<section class="feature flip" aria-labelledby="waiting">
+  <div>
+    <h2 id="waiting">All busy? The app waits for you</h2>
+    <p>If all your chargers near that place are busy, the alert says so. Tap it, or choose <strong>Remind me when one is free</strong>.</p>
+    <ol>
+      <li><strong>One tap</strong> and the app checks every minute whether one frees up, for up to 2 hours.</li>
+      <li><strong>A Live Activity</strong> on your Lock Screen shows what the app is watching and how many are free.</li>
       <li><strong>When one frees up</strong>, you get an alert. Open the charger, start directions or share the location with your car.</li>
     </ol>
     <p>Rather follow one charger? Choose <strong>Notify when free</strong>, until a time you choose.</p>
     <p>The alerts are Chargers Pro: free to try for 14 days, then a one-time purchase. Search, My chargers and prices are free.</p>
   </div>
-  <figure><img src="../img/en/arrival-alert-charger-free.jpg" alt="iPhone Lock Screen with the alert “Home: 2e Korte Baanstraat 1 is free”: 4 of 4 saved chargers near Home have a free connector" width="440" height="956" loading="lazy"><figcaption>The alert when you arrive</figcaption></figure>
+  <figure><img src="../img/en/all-busy-live-activity.jpg" alt="iPhone Lock Screen with the Live Activity of Available chargers: the app waits until a charger near Home frees up" width="440" height="956" loading="lazy"><figcaption>The app waits until one frees up</figcaption></figure>
 </section>
 
-<section class="feature flip" aria-labelledby="find">
+<section class="feature" aria-labelledby="find">
   <div>
     <h2 id="find">Find a free charger</h2>
     <p>Search by address, place or company, use your current location or pick a spot on the map. You see right away which charging stations nearby have a free connector.</p>
@@ -145,7 +157,7 @@
   <figure><img src="../img/en/search-ev-chargers-map-prices.jpg" alt="Searching for EV chargers around an address in Utrecht: map with free and busy charging points and the price per kWh" width="440" height="956" loading="lazy"><figcaption>Search with map and prices</figcaption></figure>
 </section>
 
-<section class="feature" aria-labelledby="map">
+<section class="feature flip" aria-labelledby="map">
   <div>
     <h2 id="map">The map: green is free, red is busy</h2>
     <p>Open the map full screen and see at a glance where you can charge. Tap a charger on the map to jump to it in the list, with its connectors, power and what charging costs.</p>
@@ -153,7 +165,7 @@
   <figure><img src="../img/en/map-free-and-busy-chargers.jpg" alt="Full-screen map with free (green) and busy (red) EV chargers" width="440" height="956" loading="lazy"><figcaption>Free and busy chargers on the map</figcaption></figure>
 </section>
 
-<section class="feature flip" aria-labelledby="mine">
+<section class="feature" aria-labelledby="mine">
   <div>
     <h2 id="mine">My chargers: the ones you use</h2>
     <p>Save the chargers you use often. They are grouped per place (Home, Work, …), with the free ones on top.</p>
@@ -164,6 +176,15 @@
     </ul>
   </div>
   <figure><img src="../img/en/my-chargers-per-place.jpg" alt="My chargers: saved chargers near Home with free connectors, power and price per kWh" width="440" height="956" loading="lazy"><figcaption>My chargers per place</figcaption></figure>
+</section>
+
+<section class="feature flip" aria-labelledby="nearby">
+  <div>
+    <h2 id="nearby">Chargers nearby, on the map</h2>
+    <p>Tap the small map of a saved charger and it opens full screen, with the other chargers within 500 metres. Green is free, red is busy; a star means you have already saved it.</p>
+    <p>Tap a charger to save it to My chargers or to remove it. In a few taps you have the list of all chargers around your home or work.</p>
+  </div>
+  <figure><img src="../img/en/nearby-chargers-on-map.jpg" alt="Full-screen map around a saved charger, with the chargers nearby and the button Save to My chargers" width="440" height="956" loading="lazy"><figcaption>Saving from the map</figcaption></figure>
 </section>
 
 <section class="feature" aria-labelledby="cost">
