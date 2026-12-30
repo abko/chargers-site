@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://abko.github.io/chargers-site/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://abko.github.io/chargers-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abko.github.io/chargers-site/en/"/>
     <image:image><image:loc>https://abko.github.io/chargers-site/img/available-chargers-op-iphone.jpg</image:loc></image:image>
@@ -11,11 +11,13 @@
     <image:image><image:loc>https://abko.github.io/chargers-site/img/mijn-laders-per-plek.jpg</image:loc></image:image>
     <image:image><image:loc>https://abko.github.io/chargers-site/img/laadpaal-prijs-per-kwh.jpg</image:loc></image:image>
     <image:image><image:loc>https://abko.github.io/chargers-site/img/aankomstmelding-laadpaal-vrij.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/alles-bezet-live-activity.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/laadpalen-in-de-buurt-op-kaart.jpg</image:loc></image:image>
     <image:image><image:loc>https://abko.github.io/chargers-site/img/og-nl.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://abko.github.io/chargers-site/en/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://abko.github.io/chargers-site/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://abko.github.io/chargers-site/en/"/>
     <image:image><image:loc>https://abko.github.io/chargers-site/img/en/available-chargers-on-iphone.jpg</image:loc></image:image>
@@ -24,14 +26,16 @@
     <image:image><image:loc>https://abko.github.io/chargers-site/img/en/my-chargers-per-place.jpg</image:loc></image:image>
     <image:image><image:loc>https://abko.github.io/chargers-site/img/en/ev-charger-price-per-kwh.jpg</image:loc></image:image>
     <image:image><image:loc>https://abko.github.io/chargers-site/img/en/arrival-alert-charger-free.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/en/all-busy-live-activity.jpg</image:loc></image:image>
+    <image:image><image:loc>https://abko.github.io/chargers-site/img/en/nearby-chargers-on-map.jpg</image:loc></image:image>
     <image:image><image:loc>https://abko.github.io/chargers-site/img/og-en.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://abko.github.io/chargers-site/support/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://abko.github.io/chargers-site/privacy/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>
